@@ -5,9 +5,12 @@
 </p>
 <h3 align="center">
   <b><i>ML, CV & Backend Dev, Greece</b>
- <br/> BsC UoM
 </h3>
 
+<h3 align="left">
+  <b><i>BsC UoM</b>
+ 
+</h3>
 
 <div align="center">
 
