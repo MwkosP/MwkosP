@@ -7,7 +7,7 @@
   <b><i>ML, CV & Backend Dev, Greece</b>
 </h3>
 
-<h3 align="left">
+<h3 align="center">
   <b><i>BsC UoM</b>
  
 </h3>
