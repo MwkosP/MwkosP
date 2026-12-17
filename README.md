@@ -8,11 +8,7 @@
 </h3>
 
 <h3 align="center">
-  <b><i>BsC UoM</b>
-</h3>
-
-<h3 align="center">
-  <b><i>MsC UoC</b>
+  <b><i>MsC UoC, BsC UoM</b>
 </h3>
 
 <div align="center">
